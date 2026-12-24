@@ -1,0 +1,50 @@
+CYLINDER REFILL PRICING AND DELIVERY FEE RULES
+
+1. CYLINDER REFILL PRICES
+
+The system supports the following cylinder sizes and refill prices:
+
+- 6 kg cylinder = UGX 55,000
+- 12 kg cylinder = UGX 110,000
+- 45 kg cylinder = UGX 400,000
+
+Any cylinder size or code outside these specified options must be rejected.
+
+2. DELIVERY DISTANCE AND FEES
+
+The delivery charges are classified as follows:
+
+- 0–3 km = UGX 0
+- 4–10 km = UGX 3,000
+- 11–30 km = UGX 7,000
+
+3. INPUT VALIDATION RULES
+
+The system must reject:
+
+- Invalid cylinder codes.
+- Negative delivery distances.
+- Delivery distances greater than 30 km.
+
+4. BOUNDARY VALUE VERIFICATION
+
+The following six boundary values must be tested:
+
+- 3 km = UGX 0
+- 4 km = UGX 3,000
+- 10 km = UGX 3,000
+- 11 km = UGX 7,000
+- 30 km = UGX 7,000
+- 31 km = Rejected
+
+5. VERIFICATION CHECKLIST
+
+The Second Problem Analyst must verify that:
+
+1. All cylinder sizes have the correct refill prices.
+2. Delivery distances are assigned to the correct fee categories.
+3. All six boundary values produce the expected results.
+4. Invalid cylinder codes are rejected.
+5. Negative distances are rejected.
+6. Distances above 30 km are rejected.
+7. There are no gaps or overlaps in the specified whole-kilometre distance ranges.
