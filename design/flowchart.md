@@ -16,17 +16,17 @@ flowchart TD
     H -->|NO| I[/OUTPUT REJECTED: Distance must be a whole number from 0 to 30 km. No slip.\]
     I --> J([STOP])
 H --> X(("A"))
-X -->P["SET REFILL PRICE BY SIZE"]
+X --> P["SET REFILL PRICE BY SIZE"]
 P --> Q{"distance <= 3 km?"}
 Q -->|Yes| R["delivery = UGX 0"]
-Q --|No| S{"distance <=10km?"}
+Q --|No| S{"distance <= 10 km?"}
 S --|Yes| T["delivery = UGX 3000"]
 S --|No| U["delivery = UGX 7000"]
-R --> V["total =price+delivery"]
+R --> V["total = price + delivery"]
 T --> V
 U --> V
-V --> W[/OUTPUT itemised receipt:Group 39,client,size,distance,price,delivery,TOTAL/]
+V --> W[/"OUTPUT itemised receipt TOTAL"/]
 W --> Z([END])
-```
+
 
 *Rejected inputs end without calculating a price or printing a refill slip.*
