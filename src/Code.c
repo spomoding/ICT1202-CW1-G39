@@ -33,4 +33,23 @@ if(scanf("%d", &distance) !=1 || getchar() != '\n' ||
   return 1;
   }
 
+  /*===== CODER 2: KIMBUGWE IBRAHIM : Price, delivery fee and total =====*/
+  switch (cylinder_size) {
+       case 6:  refill_price = PRICE_6KGS;  break;
+       case 12: refill_price = PRICE_12kgs; break;
+       case 45: refill_price = PRICE_45KGS; break;
+  }
+
+  if (distance <= NEAR_LIMIT)
+    delivery_fee = FEE_NEAR;
+  else if (distance <= MIDDLE_LIMIT)
+    delivery_fee = FEE_MIDDLE;
+  else
+    delivery_fee = FEE_FAR;
+
+  total_charge = refill_price + delivery_fee;
+
+
+
+
 
