@@ -12,7 +12,7 @@ flowchart TD
     D -->|YES| G["INPUT distance (km)"]
 
     G --> H{"Is distance a WHOLE NUMBER AND between 0 and 30 km?"}
-
+    Q --> |No| S{"distance <= 10 km?"}
     H -->|NO| I[/OUTPUT REJECTED: Distance must be a whole number from 0 to 30 km. No slip.\]
     I --> J([STOP])
 H --> X(("A"))
