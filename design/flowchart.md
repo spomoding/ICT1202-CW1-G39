@@ -5,7 +5,7 @@
 
 ```mermaid
 flowchart TD
-    A([START]) --> B["DISPLAY PROGRAM HEADER: ICT 1202/1203 LVC - Gas Refill Calculator. Client: Landlord Cooking Gas d
+    A([START]) --> B["DISPLAY PROGRAM HEADER: ICT 1202/1203 LVC - Gas Refill Calculator. Client: Landlord Cooking Gas d"]
     D -->|NO| E[/OUTPUT REJECTED: Cylinder size must be 6, 12 or 45. No slip is printed.\]
     E --> F([STOP])
 
