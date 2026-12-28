@@ -1,0 +1,13 @@
+Name: Namatovu Hanifah
+Reg. number: VU-BBC-2607-0881-DAY
+Role: Flowchart Designer Part 2
+
+What I produced:
+- Prepared the cylinder refill pricing section.
+- Added delivery fee decisions for the three distance ranges.
+- Included the total charge calculation and itemised receipt.
+- Combined my section with Winnie's input and validation section.
+- Submitted the corrected editable flowchart and PDF with assistance.
+
+My main commits:
+- 1561997 Complete combined Group 39 flowchart
