@@ -1,7 +1,19 @@
-Name: KIMBUGWE IBRAHIM
-Reg No: VU-DIT-2607-0906-DAY
+Name: KIMBUGWE IBRAHIM 
+Registration number: VU-DIT-2607-0906-DAY
+Group: 39
+Role: Coder 2
 
-MY CONTRIBUTIONS
-I was coder 2 
-I did the delivery fee, pricing and total 
-I modified the C codes so that they match each other and not have differing names and tags 
+I was responsible for the calculation part of our Gas Refill Calculator, written in C.
+
+My work included:
+
+- Using a `switch` statement to set the refill price for the 6 kg, 12 kg and 45 kg cylinders.
+- Using `if / else if / else` to set the delivery fee: free up to 3 km, UGX 3,000 up to 10 km and UGX 7,000 up to 30 km.
+- Calculating the total charge by adding the refill price and delivery fee.
+- Adding my code to Coder 1's input section and pushing it to our GitHub repository.
+
+My part produces the values that Coder 3 prints on the refill slip.
+
+I helped modernize the C codes so that there are no errors while building and running the programm 
+I tested the program with values of 56, 98 , 78 and it was printing rejected but not crushing which is good for our project 
+I also tested whether the project works before pushing to Github
