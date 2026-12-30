@@ -17,7 +17,7 @@ int cylinder_size, distance;
 int refill_price = 0, delivery_fee = 0, total_charge = 0;
 
 printf("ICT 1202 CW1:Gas refill calculator\n");
-printf("Client: Landlord billing tenants on gas services -Group 39\n");
+printf("Client: Landlord Cooking Gas Services - Group 39\n");
 
 printf("Enter Cylinder size in kg (6, 12 or 45): ");
 if(scanf ("%d", &cylinder_size) != 1 || getchar() != '\n' ||
