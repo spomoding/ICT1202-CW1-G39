@@ -1,4 +1,13 @@
 NABASIRYE SOLOME.
 VU-BIT-2607-2870-DAY.
-I did C startup and input section.
+
+MY CONTRIBUTIONS IN GROUP 39;
+I am the First coder.
+Where I turned a problem into instructions that is to say we were handling an issue of Landlord cooking Gas services.
+After receiving the Pseudocode and flowchart, I did the C startup, input and validation.
+I wrote the code, tested it and then pushed it to GitHub in our public repository.
 I also helped in the coordination of our group.
+
+COCLUSION.
+I completed my assignment very well and contributed to the overall group coursework which we look forward to submit.
+THANK YOU.
