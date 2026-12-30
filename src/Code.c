@@ -50,7 +50,7 @@ if(scanf("%d", &distance) !=1 || getchar() != '\n' ||
   total_charge = refill_price + delivery_fee;
 /*=====CODER 3: SANDRA AKAO: slip and extensions ====*/
 char name[30];
-printf("Customer first name:");
+printf("Customer name:");
 scanf("%29s", name);
 
 printf("\n------------REFIL SLIP------------\n");
