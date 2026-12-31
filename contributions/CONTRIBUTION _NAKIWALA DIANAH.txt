@@ -1,0 +1,11 @@
+NAKIWALA DIANAH 
+VU-BIT-2607-5291-DAY
+MY CONTRIBUTION 
+I was responsible for the first part of the pseudocode for our Gas Refill Calculator. My work included:
+
+- Writing the start of the program and the header showing the course, client name and group number.
+- Writing the steps for entering the cylinder size and rejecting any size other than 6, 12 or 45 kg.
+- Writing the steps for entering the delivery distance and rejecting anything that is not a whole number from 0 to 30 km.
+- Following our flow chart, so that a rejected input stops the program and no slip is printed.
+
+My part prepares the checked inputs used in the second part to work out the price, delivery fee and total
