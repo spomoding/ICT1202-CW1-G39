@@ -1,0 +1,14 @@
+Nmae: Sandra Akao
+Reg. number: VU-BSF-2607-4676-DAY
+Group 39
+Role: Coder 3
+I was responsible for the customer gas refill receipt part of our Gas Refil in C.
+     My work inclded;
+-Developing the receipt-printing function for the customer's gas refill slip.
+-Ensuring the printed slip displayed the customer's name and refill details.
+-Testing the receipt using a test file containing main() and resolving the errors encountered.
+-Confirming that the receipt is printed correctly before finalising.
+-Checking with my group to finalise and upload the file to GitHub.
+My part produced the final slip that was printed after the calculations were completed.
+   in conclusion, as the last coder, I finalized the receipt section, ensured everything was in place and completed my contribution to the group.
+   THANK YOU
