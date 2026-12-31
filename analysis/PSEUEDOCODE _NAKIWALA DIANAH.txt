@@ -1,0 +1,16 @@
+START
+    DISPLAY "ICT 1202/1203 CW1: Gas Refill Calculator"
+    DISPLAY "Client: Landlord Cooking Gas Services - Group 39"
+
+    DISPLAY "Enter 6, 12 or 45"
+    INPUT cylinder_size
+    IF cylinder_size is not 6, 12 or 45 THEN
+        DISPLAY "REJECTED: Cylinder size code must be 6, 12 or 45. No slip is printed."
+        STOP
+    END IF
+
+    INPUT distance
+    IF distance is not a whole number OR distance < 0 OR distance > 30 THEN
+        DISPLAY "REJECTED: Distance must be a whole number from 0 to 30 km. No slip."
+        STOP
+    END IF
