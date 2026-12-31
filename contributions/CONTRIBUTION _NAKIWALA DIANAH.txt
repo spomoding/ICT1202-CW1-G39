@@ -1,5 +1,6 @@
 NAKIWALA DIANAH 
 VU-BIT-2607-5291-DAY
+Role; PSEUDOCODE WRITER PART 1 
 MY CONTRIBUTION 
 I was responsible for the first part of the pseudocode for our Gas Refill Calculator. My work included:
 
