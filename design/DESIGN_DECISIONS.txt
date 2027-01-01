@@ -1,0 +1,31 @@
+GROUP 39 – DESIGN DECISIONS
+Case 39 – Version G
+Cooking Gas Refill Price Calculator
+
+1. Cylinder size validation
+   Only 6 kg, 12 kg and 45 kg cylinders are accepted
+   because these are the supported cylinder sizes.
+
+2. Distance validation
+   Distance must be a whole number between 0 and 30 km.
+   Invalid distances are rejected before calculating charges.
+
+3. Fixed refill prices
+   The program uses fixed prices of UGX 55,000,
+   UGX 110,000 and UGX 400,000 for the three sizes.
+   Named constants make the prices easy to maintain.
+
+4. Distance-based delivery fees
+   The program uses three distance zones.
+   Near (0–3 km) costs UGX 0.
+   Middle (4–10 km) costs UGX 3,000.
+   Far (11–30 km) costs UGX 7,000.
+
+5. Itemised receipt
+   The receipt displays the customer, cylinder size,
+   distance, zone, refill price, delivery fee and total.
+   This helps the customer understand the charge.
+
+6. Early rejection
+   The program stops when the cylinder size or distance
+   is invalid, preventing an incorrect receipt.
