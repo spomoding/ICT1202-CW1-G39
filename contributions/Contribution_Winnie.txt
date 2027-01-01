@@ -24,3 +24,16 @@ I also shared my completed flowchart section with the group to support the integ
 Conclusion:
 
 I successfully completed my assigned section and contributed to the development of the overall group project.
+
+MAIN COMMIT IDS
+
+Flowchart Contributions:
+1. Add Group 39 cooking gas calculator flowchart - 3b775ac
+2. Complete Group 39 flowchart input and validation section - 9d5ffeb
+3. Add flowchart input and validation section - e7ec0ac
+
+Contribution Statement:
+4. Add contribution statement - 24c3c2a
+
+Registration Number Update:
+5. Add registration number - 1d454bd
