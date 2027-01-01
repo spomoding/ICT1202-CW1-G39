@@ -1,0 +1,20 @@
+    CASE cylinder_size OF
+        6  : refill_price ← 55000
+        12 : refill_price ← 110000
+        45 : refill_price ← 400000
+    END CASE
+
+    IF distance <= 3 THEN
+        delivery_fee ← 0
+    ELSE IF distance <= 10 THEN
+        delivery_fee ← 3000
+    ELSE
+        delivery_fee ← 7000
+    END IF
+
+    total_charge ← refill_price + delivery_fee
+
+    DISPLAY "Business: Landlord Cooking Gas Services - Group 39"
+    DISPLAY cylinder_size, refill_price, distance
+    DISPLAY delivery_fee, total_charge
+END
