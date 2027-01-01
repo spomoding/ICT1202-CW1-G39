@@ -53,7 +53,7 @@ char name[30];
 printf("Customer name:");
 scanf("%29s", name);
 
-printf("\n------------REFIL SLIP------------\n");
+printf("\n------------REFILL SLIP------------\n");
 printf("Business: Landlord Cooking Gas Services - Group39\n");
 printf("Customer:      %s\n", name);
 printf("Cylinder size: %d kg\n", cylinder_size);
@@ -61,7 +61,7 @@ printf("Distance:      %d km\n",distance);
 printf("zone:          %s\n",
        distance <= NEAR_LIMIT ? "Near" :
 	   distance <= MIDDLE_LIMIT ? "Middle": "Far");
-printf("Refilel prince:  UGX %7d\n", refill_price);
+printf("Refill price:  UGX %7d\n", refill_price);
 printf("Delivery fee:    UGX %7d\n", delivery_fee);
 printf("TOTAL AMOUNT:    UGX %7d\n", total_charge);
 printf("--------------------------------------\n");
