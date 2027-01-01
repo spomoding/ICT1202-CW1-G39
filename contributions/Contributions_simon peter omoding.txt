@@ -1,0 +1,22 @@
+
+Name: Omoding Simon Peter
+Reg. No: VU-BCD-2607-446-DAY
+Role: Group Leader
+
+What I produced:
+- Performed program tests for rows 5–9.
+- Verified refill prices, delivery fees and total charges.
+- Confirmed that invalid cylinder sizes are rejected.
+- Confirmed that distances above 30 km are rejected.
+- Updated the test table and saved screenshots of the results.
+- Committed and pushed the test evidence to the group repository.
+ 
+Additional contributions:(Another group member didn't have access toa computer and i had to do the work on his behalf)
+- Prepared the program README and compilation instructions.
+- Prepared six design decisions.
+- Ran test rows 0–4 and verified the results.
+- Saved screenshots of the five test runs.
+- Committed and pushed the documentation and test evidence.
+
+Main commit:
+- Add Group 39 test evidence for rows 5-9 and test table
