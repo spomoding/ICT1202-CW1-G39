@@ -1,0 +1,14 @@
+NAME: JOHN EDGAR BUTA 
+Reg no: 
+Role: Pseudocode writer (part 2)
+GROUP 39
+My Contribution 
+
+I was responsible for the second part of the pseudocode for our Gas Refill Calculator. My work included:
+
+- Writing the steps that set the refill price for the 6 kg, 12 kg and 45 kg cylinders.
+- Writing the delivery fee rules: free up to 3 km, UGX 3,000 up to 10 km and UGX 7,000 up to 30 km.
+- Writing the calculation of the total charge from the refill price and delivery fee.
+- Writing the steps that display the refill slip and end the program, following our flow chart.
+
+My part continues from the first part, using the checked cylinder size and distance.
