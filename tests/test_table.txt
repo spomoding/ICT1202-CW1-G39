@@ -1,0 +1,17 @@
+GROUP 39 - CASE 39 - VERSION G
+GAS REFILL CALCULATOR - TEST TABLE
+
+Distance (km)
+Amounts in UGX
+
+Row | Size | Distance | Price   | Fee  | Total
+0   | 6    | 0        | 55000   | 0    | 55000
+1   | 6    | 3        | 55000   | 0    | 55000
+2   | 12   | 4        | 110000  | 3000 | 113000
+3   | 12   | 10       | 110000  | 3000 | 113000
+4   | 45   | 11       | 400000  | 7000 | 407000
+5   | 45   | 30       | 400000  | 7000 | 407000
+6   | 6    | 7        | 55000   | 3000 | 58000
+7   | 12   | 2        | 110000  | 0    | 110000
+8   | 10   | 5        | REJECTED - Invalid cylinder code
+9   | 6    | 31       | REJECTED - Invalid distance
