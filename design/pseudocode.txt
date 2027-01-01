@@ -1,0 +1,38 @@
+GROUP 39 - CASE 39, VERSION G
+START
+    OUTPUT "ICT 1202 CW1: Gas refill calculator"
+    OUTPUT "Client: Landlord Cooking Gas Services - Group 39"
+    OUTPUT "Enter cylinder size in kg (6, 12 or 45)"
+    INPUT cylinder_size
+    IF cylinder_size is not a whole number OR is not 6, 12 or 45 THEN
+        OUTPUT "REJECTED: Cylinder size code must be 6, 12 or 45."
+        STOP
+    END IF
+    OUTPUT "Enter distance (km)"
+    INPUT distance
+    IF distance is not a whole number OR distance < 0 OR distance > 30 THEN
+        OUTPUT "REJECTED: Distance must be a whole number from 0 to 30 km."
+        STOP
+    END IF
+    CASE cylinder_size OF
+        6  : refill_price <- 55000
+        12 : refill_price <- 110000
+        45 : refill_price <- 400000
+    END CASE
+    IF distance <= 3 THEN
+        delivery_fee <- 0
+        zone <- "Near"
+    ELSE IF distance <= 10 THEN
+        delivery_fee <- 3000
+        zone <- "Middle"
+    ELSE
+        delivery_fee <- 7000
+        zone <- "Far"
+    END IF
+    total_charge <- refill_price + delivery_fee
+    OUTPUT "Customer name"
+    INPUT name
+    OUTPUT "REFILL SLIP"
+    OUTPUT business, name, cylinder_size, distance, zone
+    OUTPUT refill_price, delivery_fee, total_charge in UGX
+END

@@ -1,5 +1,5 @@
 Repository: https://github.com/spomoding/ICT1202-CW1-G39
-Final tag: cw1-final (planned)
+Final tag: cw1-final (pending)
 Commit ID: Pending final tag
 
 GROUP 39 - ICT1202 / 1203 COURSEWORK ONE
@@ -19,20 +19,20 @@ design/flowchart.pdf       Combined flowchart
 design/                   Supporting design files
 tests/                    Test table and screenshots
 contributions/            Individual contribution statements
-design/DESIGN_DECISIONS.txt  Design decision log
+DESIGN_DECISIONS.txt         Design decision log
+design/pseudocode.txt        Combined pseudocode
 
 GROUP MEMBERS AND ROLES
 Omoding Simon Peter - Group leader and repository manager - VU-BCD-2607-4446-DAY
 Ssekamatte Kevin - Problem analyst - VU-BCS-2607-0564-DAY
 Wanasolo Junior - Problem analyst - VU-BBC-2607-1394-DAY
 Dianah Nakiwala - Pseudocode writer - VU-BIT-2607-5291-DAY
-Muwoya Jonathan - Pseudocode writer - VU-BBC-2607-3402-DAY
 Winnie Kiconco - Flowchart designer - VU-BBC-2603-3821-DAY
 Namatovu Hanifah - Flowchart designer - VU-BBC-2607-0881-DAY
 Nabasirye Solome - Coder 1 - VU-BIT-2607-2870-DAY
 Kimbugwe Ibrahim - Coder 2 - VU-DIT-2607-0906-DAY
 Sandra Akao - Coder 3 - VU-BSF-2607-4676-DAY
-John Edgar Buta - Tester and documenter - VU-BSF-2607-4626-DAY
+John Edgar Buta - Tester and documenter; pseudocode Part 2 - VU-BSF-2607-4626-DAY
 Abaasa Ambrose - Tester and documenter - VU-BSF-2607-1384-DAY
 
 REQUIREMENTS

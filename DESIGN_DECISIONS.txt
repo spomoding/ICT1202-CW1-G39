@@ -1,0 +1,36 @@
+GROUP 39 - CASE 39, VERSION G
+Design Decision Log - Cooking Gas Refill Price Calculator
+
+1. Cylinder validation
+We chose: Accept only 6, 12 and 45 kg.
+Alternative: Accepting any positive cylinder size.
+Why: The client has prices for only these three sizes. Other sizes cannot
+be priced reliably.
+
+2. Distance validation
+We chose: Accept whole kilometres from 0 through 30.
+Alternative: Accepting any non-negative distance.
+Why: The delivery rules stop at 30 km, and the test data uses whole kilometres.
+
+3. Refill price selection
+We chose: Named price constants selected using a switch.
+Alternative: A separate if statement for each size.
+Why: Each valid cylinder size has one fixed price, and the switch makes
+the three alternatives easy to read.
+
+4. Delivery fee bands
+We chose: An if / else if / else chain using the limits 3 and 10.
+Alternative: Checking every kilometre individually.
+Why: The fee is constant within each band, and the chain handles the
+boundaries without repeating rules.
+
+5. Itemised receipt
+We chose: Display the price, fee and total separately with the customer
+name, size, distance and zone.
+Alternative: Displaying only the total.
+Why: The landlord and customer can see how the charge was calculated.
+
+6. Early rejection
+We chose: Stop after an invalid size or distance.
+Alternative: Continuing with a default value.
+Why: A default could produce a misleading charge and an incorrect slip.
